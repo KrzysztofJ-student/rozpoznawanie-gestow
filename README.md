@@ -1,1 +1,0 @@
-# rozpoznawanie-gestow
